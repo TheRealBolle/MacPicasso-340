@@ -1,0 +1,205 @@
+# MacPicasso 340 Clone
+  
+This is a recreation of the MacPicasso 340 Nubus video card.  
+The schematics have been reverse engineered and a new PCB was created based on the schematics.
+  
+![fully populated board](/Picasso_OG_vs_Clone.jpg)
+  
+The provided PCB files are licensed under CC-BY-NC-SA - they are NOT intended for commercial use.  
+
+  
+# Board Files
+  
+The provided gerber files have been generated using the JLCPCB EAGLE cam job files.
+
+# BOM
+
+All capacitors are ceramic unless noted otherwise.
+
+Part | Value | Package
+--- | --- | ---
+C1 | 10nF | C0805
+C2 | 10nF | C0805
+C3 | 10nF | C0805
+C4 | 10nF | C0805
+C5 | 10nF | C0805
+C6 | 10nF | C0805
+C7 | 10nF | C0805
+C8 | 10nF | C0805
+C9 | 22uF/10V Tantalum | B/3528-21W
+C10 | 22uF/10V Tantalum | B/3528-21W
+C11 | 10nF | C0805
+C12 | 10nF | C0805
+C13 | 10nF | C0805
+C14 | 10nF | C0805
+C15 | 10nF | C0805
+C16 | 22uF/10V Tantalum | B/3528-21W
+C17 | 22uF/10V Tantalum | B/3528-21W
+C18 | 22uF/10V Tantalum | B/3528-21W
+C19 | 10nF | C0805
+C20 | 10nF | C0805
+C21 | 10nF | C0805
+C22 | 10nF | C0805
+C23 | 10nF | C0805
+C24 | 10nF | C0805
+C25 | 10nF | C0805
+C26 | 10nF | C0805
+C27 | 10nF | C0805
+C28 | 10nF | C0805
+C29 | 10nF | C0805
+C30 | 10nF | C0805
+C31 | 10nF | C0805
+C32 | 10nF | C0805
+C33 | 10nF | C0805
+C34 | 10nF | C0805
+C35 | 10nF | C0805
+C36 | 10nF | C0805
+C37 | 10nF | C0805
+C38 | 10nF | C0805
+C39 | 10nF | C0805
+C40 | 10nF | C0805
+C41 | 10nF | C0805
+C42 | 10nF | C0805
+C43 | 10nF | C0805
+C44 | 10nF | C0805
+C45 | 10nF | C0805
+C46 | 22pF | C0805
+C47 | 22pF | C0805
+C48 | 10uF/10V Tantalum | A/3216-18R
+C49 | 10nF | C0805
+C50 | 10nF | C0805
+C51 | 10uF | A/3216-18R
+C52 | 10nF | C0805
+C53 | 22uF/10V Tantalum | B/3528-21W
+C54 | 10nF | C0805
+C55 | 22uF/10V Tantalum | B/3528-21W
+C56 | 22uF/10V Tantalum | B/3528-21W
+C57 | 10nF | C0805
+C58 | 10nF | C0805
+C59 | 10nF | C0805
+C60 | 10nF | C0805
+C61 | 33pF | C0805
+C62 | 33pF | C0805
+C63 | 33pF | C0805
+C64 | 10nF | C0805
+C65 | 33pF | C0805
+C66 | 33pF | C0805
+C67 | 33pF | C0805
+C68 | 33pF | C0805
+C69 | 33pF | C0805
+C70 | 33pF | C0805
+C71 | 33pF | C0805
+C72 | 33pF | C0805
+C73 | 33pF | C0805
+C74 | 33pF | C0805
+C75 | 33pF | C0805
+C76 | 33pF | C0805
+C77 | 10nF | C0805
+IC1 | SGRAM 256K x 32 | QFP100
+IC2 | SGRAM 256K x 32 | QFP100
+IC3 | SGRAM 256K x 32 | QFP100
+IC4 | SGRAM 256K x 32 | QFP100
+IC5 | CL-GD5480 | PQFP208
+IC6 | EZ1085CT(ADJ) | TO220
+IC7 | XC3164A-PQ160-4C | PQFP160
+IC8 | SST39SF010 | PLCC32
+IC9 | XC1765 | DIL8
+IC10 | 74F86D | SO14
+IC11 | QS3384 | SO24W
+IC12 | 74HCT00D | SO14
+IC13 | 74F86D | SO14
+L1 | ferrite | L1812
+L2 | ferrite | L1812
+L3 | ferrite | L1812
+L4 | ferrite | L3216C
+L5 | ferrite | L3216C
+R1 | 10k | R0805
+R2 | 10k | R0805
+R3 | 10k | R0805
+R4 | 10k | R0805
+R5 | 10k | R0805
+R6 | 10k | R0805
+R7 | 10k | R0805
+R8 | 10k | R0805
+R9 | 33 | R0805
+R10 | 33 | R0805
+R11 | 1k | R0805
+R12 | 3k3 | R0805
+R13 | 3k3 | R0805
+R14 | 3k3 | R0805
+R15 | 3k3 | R0805
+R16 | 33 | R0805
+R17 | 3k3 | R0805
+R18 | 3k3 | R0805
+R19 | 3k3 | R0805
+R20 | 3k3 | R0805
+R21 | 3k3 | R0805
+R22 | 3k3 | R0805
+R23 | 6k8 | R0805
+R24 | 6k8 | R0805
+R25 | 6k8 | R0805
+R26 | 6k8 | R0805
+R27 | 6k8 | R0805
+R28 | 6k8 | R0805
+R29 | 10 | R0805
+R30 | 10 | R0805
+R31 | 10 | R0805
+R32 | 10 | R0805
+R33 | 10 | R0805
+R34 | 10 | R0805
+R35 | 10 | R0805
+R36 | 10 | R0805
+R37 | 10 | R0805
+R38 | 10 | R0805
+R39 | 10 | R0805
+R40 | 10 | R0805
+R41 | 10 | R0805
+R42 | 10 | R0805
+R43 | 10 | R0805
+R44 | 10 | R0805
+R45 | 10 | R0805
+R46 | 10 | R0805
+R47 | 10 | R0805
+R48 | 10 | R0805
+R49 | 10 | R0805
+R50 | 10 | R0805
+R51 | 10 | R0805
+R52 | 10 | R0805
+R53 | 6k8 | R0805
+R54 | 6k8 | R0805
+R55 | 6k8 | R0805
+R56 | 6k8 | R0805
+R57 | 6k8 | R0805
+R58 | 6k8 | R0805
+R59 | 68 | R0805
+R60 | 68 | R0805
+R61 | 1 | R0805
+R62 | 1 | R0805
+R63 | 120 | R0805
+R64 | 220 | R0805
+R65 | 2k2 | R0805
+R66 | 6k8 | R0805
+R67 | 1k | R0805
+R68 | 6k8 | R0805
+R69 | 1k | R0805
+R70 | 1k | R0805
+R71 | 1k | R0805
+R72 | 6k8 | R0805
+R73 | 6k8 | R0805
+R75 | 33 | R0805
+R76 | 33 | R0805
+R77 | 33 | R0805
+R78 | 560 | R0805
+R79 | 560 | R0805
+R80 | 560 | R0805
+R81 | 10 | R0805
+R83 | 6k8 | R0805
+R84 | 75 | R0805
+R85 | 22k | R0805
+R86 | 22k | R0805
+R87 | 75 | R0805
+R88 | 75 | R0805
+R89 | 75 | R0805
+R90 | 3k3 | R0805
+R91 | 3k3 | R0805
+R94 | 1k | R0805
