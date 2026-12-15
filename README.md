@@ -203,3 +203,8 @@ R89 | 75 | R0805
 R90 | 3k3 | R0805
 R91 | 3k3 | R0805
 R94 | 1k | R0805
+X1 | DIN 41612 | Male, angled, 96pin ABC
+X3 | SUBD15 |
+X4 | SUBHD15 |
+XT1 | 14.318M | HC49
+XT2 | 25M to 33M | DIL14 and SMT footprints
